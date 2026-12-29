@@ -1,0 +1,26 @@
+# VGGT code (people can clone it themselves, see README)
+vggt_repo/
+
+# Room photos for localisation (too many, too big)
+localization/room_photos/
+
+# Big 3D files and model weights
+*.ply
+*.spz
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Editor / OS clutter
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
